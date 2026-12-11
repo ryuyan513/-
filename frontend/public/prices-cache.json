@@ -1,17 +1,17 @@
 {
   "wti": {
-    "price": 81.2,
+    "price": 77.62,
     "change": 0.0,
-    "period": "2026-12-10"
+    "period": "2026-12-11"
   },
   "brent": {
-    "price": 89.53,
+    "price": 83.56,
     "change": 0.0,
-    "period": "2026-12-10"
+    "period": "2026-12-11"
   },
   "henry_hub": {
-    "price": 4.03,
+    "price": 4.07,
     "change": 0.0,
-    "period": "2026-12-10"
+    "period": "2026-12-11"
   }
 }
